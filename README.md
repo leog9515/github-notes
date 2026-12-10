@@ -6,5 +6,5 @@
 
 3.  Repo: A place to hold a lot of files for a certain project
 
-4.  Commit:
+4.  Commit: A save of the current code or text 
 
